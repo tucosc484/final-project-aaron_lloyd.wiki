@@ -14,7 +14,6 @@ Chosen database: SQLite / MongoDB
 * profile_likes
 * profile_dislikes
 * user_id (to display their name)
-* groupList_id (to display the groups they are in)
 
 ## Posts
 * post_id
@@ -28,5 +27,6 @@ Chosen database: SQLite / MongoDB
 * group_name
 * group_population (how many people in that group)
 * group_description
+
 
 
