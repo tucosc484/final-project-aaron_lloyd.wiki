@@ -1,4 +1,4 @@
-Chosen database: SQLite / MongoDB
+Chosen database: MongoDB
 
 # Tables:
 
